@@ -1,0 +1,11 @@
+# Conda environment for this repo.
+#   conda env create -f environment.yml
+#   conda activate dsc180a-edm
+name: dsc180a-edm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - -r requirements.txt

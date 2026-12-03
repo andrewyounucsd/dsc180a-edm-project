@@ -1,0 +1,25 @@
+# Python packages for the notebooks and run.py (Python 3.10-3.12, NVIDIA GPU recommended).
+# The notebooks also download NVIDIA's EDM code (pinned commit), pretrained networks, data and classifiers themselves.
+
+# Deep learning
+torch>=2.2
+torchvision
+
+# Numerics, data and plots
+numpy
+scipy
+pandas
+pyarrow          # reads Hugging Face's CIFAR-10 parquet files
+pillow
+matplotlib
+
+# Needed by EDM's own code (dnnlib, torch_utils, train.py, fid.py)
+requests
+click
+psutil
+tqdm
+
+# Running the notebooks from run.py
+jupyter
+nbconvert
+ipykernel
