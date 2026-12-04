@@ -65,7 +65,7 @@ The notebooks download everything on the first run.
 | Samples next to nearest training images | part 6, "Is it memorization?" | `figures/part6_03.png`, `figures/part6_04.png` |
 | CFG grids with my trained network | part 6, "The effect of CFG" | `figures/part6_05.png`, `figures/part6_06.png` |
 | MNIST CFG: loss, sample grid, accuracy and FID vs w | `mnist_cfg_train.ipynb` (run the first 3 cells of `guidance_mnist.ipynb` first) | `figures/mnist_00.png`–`mnist_02.png`, `results/mnist_cfg_n1000.json` |
-| Full EDM run on all 50,000 images: loss and FID across snapshots | `python run.py full_run`, then `cifar10_edm_lab.ipynb`, "Encouraged: an actual training run" (EDM `train.py`, ~1.5 h, 0.55M images) | `figures/full_run.png`, `results/full_run.json` |
+| Full EDM run on all 50,000 images: loss and FID across snapshots | `python run.py full_run`, then `cifar10_edm_lab.ipynb`, "Encouraged: an actual training run". My run: EDM `train.py` for 0.55M images (~1.5 h), then continued from the 0.5M snapshot with `--transfer` (weights kept, optimizer restarted) to 2.5M images in total (~6 h). The cell combines both runs on one axis | `figures/full_run.png`, `results/full_run.json` |
 
 ## NA-RFM extension
 `notebooks/narfm_cifar10_replication.ipynb` replicates NA-RFM's Table 2 with the paper's public code. It was first done as
