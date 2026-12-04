@@ -9,8 +9,8 @@ https://arxiv.org/abs/2602.11395, code: https://github.com/isotrivial/na-rfm). S
 ## Setup
 You need an NVIDIA GPU (I used a UCSD DataHub server with 1 GPU, `scipy-ml-notebook`). Pick one of the three options.
 
-    git clone https://github.com/andrewyounucsd/dsc180a-edm-report.git
-    cd dsc180a-edm-report
+    git clone https://github.com/andrewyounucsd/dsc180a-edm-project.git
+    cd dsc180a-edm-project
 
 **Conda**
 
@@ -72,7 +72,7 @@ The notebooks download everything on the first run.
 the Nov 4 assignment, part 4 (also in its own repo, https://github.com/andrewyounucsd/dsc180a-narfm-replication).
 
 **Run it in Colab**, not with `run.py`: it installs its own packages and saves to Google Drive.
-1. Open [the notebook in Colab](https://colab.research.google.com/github/andrewyounucsd/dsc180a-edm-report/blob/main/notebooks/narfm_cifar10_replication.ipynb), then Runtime → Change runtime type → T4 GPU.
+1. Open [the notebook in Colab](https://colab.research.google.com/github/andrewyounucsd/dsc180a-edm-project/blob/main/notebooks/narfm_cifar10_replication.ipynb), then Runtime → Change runtime type → T4 GPU.
 2. Run the cells top to bottom. It mounts Google Drive and saves to `MyDrive/dsc180_narfm/`; each step skips work already saved there, so after a disconnect rerun the setup cells and continue.
 3. Copy the outputs into `figures/narfm/` and `results/narfm/`.
 
